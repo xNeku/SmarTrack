@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8C6B60992FA0F8470058B48C /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C6B60982FA0F8470058B48C /* WidgetKit.framework */; };
+		8C6B609B2FA0F8470058B48C /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C6B609A2FA0F8470058B48C /* SwiftUI.framework */; };
+		8C6B60A62FA0F8480058B48C /* SmartTrackWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8C6B60962FA0F8470058B48C /* SmartTrackWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8C6B60B22FA0FF490058B48C /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C6B60B12FA0FF490058B48C /* WidgetKit.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		8C6B60552FA0EE090058B48C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,12 +28,38 @@
 			remoteGlobalIDString = 8C6B60422FA0EE070058B48C;
 			remoteInfo = SmarTrack;
 		};
+		8C6B60A42FA0F8480058B48C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8C6B603B2FA0EE070058B48C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8C6B60952FA0F8470058B48C;
+			remoteInfo = SmartTrackWidgetExtension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8C6B60AB2FA0F8480058B48C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				8C6B60A62FA0F8480058B48C /* SmartTrackWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		8C6B60432FA0EE070058B48C /* SmarTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmarTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8C6B60542FA0EE090058B48C /* SmarTrackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SmarTrackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8C6B605E2FA0EE090058B48C /* SmarTrackUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SmarTrackUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C6B60962FA0F8470058B48C /* SmartTrackWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SmartTrackWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C6B60982FA0F8470058B48C /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = /System/Library/Frameworks/WidgetKit.framework; sourceTree = "<absolute>"; };
+		8C6B609A2FA0F8470058B48C /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = /System/Library/Frameworks/SwiftUI.framework; sourceTree = "<absolute>"; };
+		8C6B60B02FA0FBCE0058B48C /* SmartTrackWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SmartTrackWidgetExtension.entitlements; sourceTree = "<group>"; };
+		8C6B60B12FA0FF490058B48C /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.4.sdk/System/Library/Frameworks/WidgetKit.framework; sourceTree = DEVELOPER_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -36,6 +69,13 @@
 				Info.plist,
 			);
 			target = 8C6B60422FA0EE070058B48C /* SmarTrack */;
+		};
+		8C6B60AA2FA0F8480058B48C /* Exceptions for "SmartTrackWidget" folder in "SmartTrackWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8C6B60952FA0F8470058B48C /* SmartTrackWidgetExtension */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -58,6 +98,14 @@
 			path = SmarTrackUITests;
 			sourceTree = "<group>";
 		};
+		8C6B609C2FA0F8470058B48C /* SmartTrackWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8C6B60AA2FA0F8480058B48C /* Exceptions for "SmartTrackWidget" folder in "SmartTrackWidgetExtension" target */,
+			);
+			path = SmartTrackWidget;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -65,6 +113,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8C6B60B22FA0FF490058B48C /* WidgetKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -82,15 +131,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		8C6B60932FA0F8470058B48C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C6B609B2FA0F8470058B48C /* SwiftUI.framework in Frameworks */,
+				8C6B60992FA0F8470058B48C /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		8C6B603A2FA0EE070058B48C = {
 			isa = PBXGroup;
 			children = (
+				8C6B60B02FA0FBCE0058B48C /* SmartTrackWidgetExtension.entitlements */,
 				8C6B60452FA0EE070058B48C /* SmarTrack */,
 				8C6B60572FA0EE090058B48C /* SmarTrackTests */,
 				8C6B60612FA0EE090058B48C /* SmarTrackUITests */,
+				8C6B609C2FA0F8470058B48C /* SmartTrackWidget */,
+				8C6B60972FA0F8470058B48C /* Frameworks */,
 				8C6B60442FA0EE070058B48C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -101,8 +162,19 @@
 				8C6B60432FA0EE070058B48C /* SmarTrack.app */,
 				8C6B60542FA0EE090058B48C /* SmarTrackTests.xctest */,
 				8C6B605E2FA0EE090058B48C /* SmarTrackUITests.xctest */,
+				8C6B60962FA0F8470058B48C /* SmartTrackWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		8C6B60972FA0F8470058B48C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8C6B60982FA0F8470058B48C /* WidgetKit.framework */,
+				8C6B60B12FA0FF490058B48C /* WidgetKit.framework */,
+				8C6B609A2FA0F8470058B48C /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -115,10 +187,12 @@
 				8C6B603F2FA0EE070058B48C /* Sources */,
 				8C6B60402FA0EE070058B48C /* Frameworks */,
 				8C6B60412FA0EE070058B48C /* Resources */,
+				8C6B60AB2FA0F8480058B48C /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				8C6B60A52FA0F8480058B48C /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				8C6B60452FA0EE070058B48C /* SmarTrack */,
@@ -176,6 +250,28 @@
 			productReference = 8C6B605E2FA0EE090058B48C /* SmarTrackUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		8C6B60952FA0F8470058B48C /* SmartTrackWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C6B60A72FA0F8480058B48C /* Build configuration list for PBXNativeTarget "SmartTrackWidgetExtension" */;
+			buildPhases = (
+				8C6B60922FA0F8470058B48C /* Sources */,
+				8C6B60932FA0F8470058B48C /* Frameworks */,
+				8C6B60942FA0F8470058B48C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8C6B609C2FA0F8470058B48C /* SmartTrackWidget */,
+			);
+			name = SmartTrackWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = SmartTrackWidgetExtension;
+			productReference = 8C6B60962FA0F8470058B48C /* SmartTrackWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -197,6 +293,9 @@
 						CreatedOnToolsVersion = 26.4.1;
 						TestTargetID = 8C6B60422FA0EE070058B48C;
 					};
+					8C6B60952FA0F8470058B48C = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
 				};
 			};
 			buildConfigurationList = 8C6B603E2FA0EE070058B48C /* Build configuration list for PBXProject "SmarTrack" */;
@@ -216,6 +315,7 @@
 				8C6B60422FA0EE070058B48C /* SmarTrack */,
 				8C6B60532FA0EE090058B48C /* SmarTrackTests */,
 				8C6B605D2FA0EE090058B48C /* SmarTrackUITests */,
+				8C6B60952FA0F8470058B48C /* SmartTrackWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -236,6 +336,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		8C6B605C2FA0EE090058B48C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C6B60942FA0F8470058B48C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -266,6 +373,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		8C6B60922FA0F8470058B48C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -279,6 +393,11 @@
 			target = 8C6B60422FA0EE070058B48C /* SmarTrack */;
 			targetProxy = 8C6B605F2FA0EE090058B48C /* PBXContainerItemProxy */;
 		};
+		8C6B60A52FA0F8480058B48C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8C6B60952FA0F8470058B48C /* SmartTrackWidgetExtension */;
+			targetProxy = 8C6B60A42FA0F8480058B48C /* PBXContainerItemProxy */;
+		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
@@ -287,6 +406,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SmarTrack/SmarTrack.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = XAPFT9M4MV;
@@ -313,6 +434,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = n3ku.SmarTrack;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -332,6 +454,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SmarTrack/SmarTrack.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = XAPFT9M4MV;
@@ -358,6 +482,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = n3ku.SmarTrack;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -590,6 +715,98 @@
 			};
 			name = Release;
 		};
+		8C6B60A82FA0F8480058B48C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = SmartTrackWidgetExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XAPFT9M4MV;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SmartTrackWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SmartTrackWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = n3ku.SmarTrack.SmartTrackWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.4;
+			};
+			name = Debug;
+		};
+		8C6B60A92FA0F8480058B48C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = SmartTrackWidgetExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XAPFT9M4MV;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SmartTrackWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SmartTrackWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = n3ku.SmarTrack.SmartTrackWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.4;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -625,6 +842,15 @@
 			buildConfigurations = (
 				8C6B60702FA0EE090058B48C /* Debug */,
 				8C6B60712FA0EE090058B48C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8C6B60A72FA0F8480058B48C /* Build configuration list for PBXNativeTarget "SmartTrackWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C6B60A82FA0F8480058B48C /* Debug */,
+				8C6B60A92FA0F8480058B48C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

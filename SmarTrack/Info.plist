@@ -2,9 +2,13 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<key>UIBackgroundModes</key>
-	<array>
-		<string>remote-notification</string>
-	</array>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>SmarTrack necesita acceso a tu carpeta de Documentos para leer y sincronizar el archivo de Obsidian.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>SmarTrack puede sincronizar con un archivo markdown en el Escritorio.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>SmarTrack puede sincronizar con un archivo markdown en Descargas.</string>
+	<key>NSFileProviderDomainUsageDescription</key>
+	<string>SmarTrack necesita acceso a archivos para sincronizar con Obsidian.</string>
 </dict>
 </plist>

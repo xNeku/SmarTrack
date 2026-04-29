@@ -1,0 +1,33 @@
+# Xcode
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+.build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift Package Manager
+.swiftpm/
+
+# Obsidian (personal notes)
+*.obsidian/
+
+# Personal images (mascot)
+SmarTrack/perezoso1.png
+SmarTrack/perezoso2.png
+SmarTrack/Assets.xcassets/perezoso1.png
+SmarTrack/Assets.xcassets/perezoso2.png
+SmarTrack/Assets.xcassets/perezoso1.imageset/perezoso1.png
+SmarTrack/Assets.xcassets/perezoso2.imageset/perezoso2.png
+
+# Credentials / secrets
+*.pem
+*.key

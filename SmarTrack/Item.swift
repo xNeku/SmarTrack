@@ -2,17 +2,7 @@
 //  Item.swift
 //  SmarTrack
 //
-//  Created by Nicolás Díaz Ulloa on 28/04/2026.
+//  This file is intentionally left empty.
+//  The original Xcode template Item model has been replaced by:
+//    STTask.swift, STRoutine.swift, STEvent.swift
 //
-
-import Foundation
-import SwiftData
-
-@Model
-final class Item {
-    var timestamp: Date
-    
-    init(timestamp: Date) {
-        self.timestamp = timestamp
-    }
-}
